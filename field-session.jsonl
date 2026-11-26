@@ -1,0 +1,17 @@
+{"at":0,"actor":"billing","kind":"terms","body":{"point":"P","periods":{"m1":[0,100],"m2":[100,200],"m3":[200,300]},"currency_cents_per_l":2,"meter_models":{"old":{"max":999,"liters_per_count":1},"new":{"max":4999,"liters_per_count":2}}}}
+{"at":1,"actor":"crew","kind":"install","body":{"point":"P","serial":"O-5","device_address":34,"model":"old","handover_s":[0,0],"opening":960}}
+{"at":6,"actor":"old","kind":"read","body":{"serial":"O-5","device_address":34,"boot":"b1","sample":"o1","observed_s":[6,6],"value":968}}
+{"at":74,"actor":"old","kind":"read","body":{"serial":"O-5","device_address":34,"boot":"b1","sample":"o2","observed_s":[71,72],"value":996}}
+{"at":92,"actor":"old","kind":"read","body":{"serial":"O-5","device_address":34,"boot":"b1","sample":"o3","observed_s":[90,91],"value":7}}
+{"at":103,"actor":"crew","kind":"swap","body":{"point":"P","work":"h9","rev":1,"retiring":"O-5","serial":"N-2","device_address":34,"model":"new","handover_s":[98,104],"closing":12,"opening":200,"quality":"unclear"}}
+{"at":106,"actor":"new","kind":"read","body":{"serial":"N-2","device_address":34,"boot":"r1","sample":"n1","observed_s":[103,105],"value":206}}
+{"at":107,"actor":"billing","kind":"claim","body":{"point":"P","period":"m1","request":"take-19"}}
+{"at":108,"actor":"billing","kind":"claim","body":{"point":"P","period":"m1","request":"take-19"}}
+{"at":109,"actor":"old","kind":"disconnect","body":{}}
+{"at":113,"actor":"old","kind":"read","body":{"serial":"O-5","device_address":34,"boot":"b1","sample":"o4","observed_s":[96,97],"value":12}}
+{"at":116,"actor":"new","kind":"read","body":{"serial":"N-2","device_address":34,"boot":"r1","sample":"n2","observed_s":[115,115],"value":218}}
+{"at":130,"actor":"crew","kind":"swap","body":{"point":"P","work":"h9","rev":2,"retiring":"O-5","serial":"N-2","device_address":34,"model":"new","handover_s":[100,100],"closing":15,"opening":202,"quality":"checked"}}
+{"at":142,"actor":"new","kind":"read","body":{"serial":"N-2","device_address":34,"boot":"r2","sample":"n1","observed_s":[141,141],"value":3}}
+{"at":149,"actor":"crew","kind":"meter_restart","body":{"serial":"N-2","before_boot":"r1","after_boot":"r2","observed_s":[140,140],"before":224,"after":0}}
+{"at":152,"actor":"billing","kind":"inspect","body":{"point":"P","periods":["m1","m2"]}}
+{"at":205,"actor":"billing","kind":"claim","body":{"point":"P","period":"m2","request":"take-20"}}
